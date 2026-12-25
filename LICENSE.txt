@@ -1,0 +1,8 @@
+ArcaneON DPI — proprietary software notice
+Copyright (c) 2026 ArcaneON. All rights reserved.
+
+Permission is granted to download and run the official, unmodified ArcaneON DPI application for lawful use, free of charge. No permission is granted to distribute modified versions of the proprietary ArcaneON interface, controller or launcher, copy their source code, or represent modified products as official ArcaneON releases, except as permitted by applicable law.
+
+Third-party components (including zapret2, WinDivert, Cygwin, LuaJIT and the fonts) retain their own respective licenses. This notice does not restrict any rights those licenses or applicable law grant, including rights to modify, replace, redistribute, or reverse engineer to debug modifications to covered libraries. Corresponding third-party source and license texts are provided with each release.
+
+THE PROPRIETARY SOFTWARE IS PROVIDED AS IS, WITHOUT WARRANTY TO THE EXTENT PERMITTED BY APPLICABLE LAW.
