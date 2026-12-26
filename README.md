@@ -10,7 +10,7 @@
 
 ---
 
-ArcaneON DPI предназначен для Windows 10 и 11. Он автоматически подбирает рабочий способ подключения для YouTube и Discord. Telegram включается отдельной кнопкой. Программа не требует регистрации, подписки или установки.
+ArcaneON DPI — бесплатная портативная программа для обхода DPI в Windows 10 и 11 с графическим интерфейсом для zapret2. Она автоматически подбирает рабочий способ подключения для YouTube и Discord. Для Telegram Desktop предусмотрен отдельный локальный прокси. Программа не требует регистрации, подписки или установки.
 
 ## Что нового в `v0.4.5` — Liquid Glass
 
@@ -81,4 +81,4 @@ ArcaneON DPI предназначен для Windows 10 и 11. Он автома
 
 ## English
 
-ArcaneON DPI is a free portable Windows connectivity utility featuring an original Rust interface inspired by Liquid Glass, adaptive YouTube and Discord connectivity, and a separate Telegram Desktop proxy. Download the x64 build for 64-bit Windows 10/11, or the experimental x86 Legacy build only for 32-bit Windows 10. Standard administrator approval is required; no installer or subscription is needed. Proprietary ArcaneON code is closed-source; original third-party licensing and attribution are preserved in the release archives.
+ArcaneON DPI is a free portable DPI bypass utility for Windows with a native Rust zapret GUI powered by zapret2. It features a Liquid Glass interface, adaptive connectivity for YouTube and Discord, and a separate Telegram proxy for Windows. Download the x64 build for 64-bit Windows 10/11, or the experimental x86 Legacy build only for 32-bit Windows 10. Standard administrator approval is required; no installer or subscription is needed. Proprietary ArcaneON code is closed-source; original third-party licensing and attribution are preserved in the release archives.
