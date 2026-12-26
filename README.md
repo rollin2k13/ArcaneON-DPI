@@ -1,22 +1,84 @@
-# ArcaneON DPI
+# ArcaneON DPI `0.4.5` для Windows
 
-**Интернет на твоих условиях.**
+**Интернет на твоих условиях.**  
+Бесплатное портативное приложение с адаптивным системным подключением, отдельным Telegram-модулем и интерфейсом Liquid Glass на Rust.
 
-Бесплатная переносимая утилита для Windows с интерфейсом. Одна кнопка запускает подбор доступной стратегии подключения; закрытие окна сворачивает приложение в трей.
+[![Release](https://img.shields.io/github/v/release/rollin2k13/ArcaneON-DPI?color=29D8C5&label=Release)](https://github.com/rollin2k13/ArcaneON-DPI/releases/latest)
+[![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-29D8C5?logo=windows)](https://github.com/rollin2k13/ArcaneON-DPI/releases)
+[![Rust](https://img.shields.io/badge/Rust-native-29D8C5?logo=rust)](https://www.rust-lang.org/)
+[![Downloads](https://img.shields.io/github/downloads/rollin2k13/ArcaneON-DPI/total?color=29D8C5)](https://github.com/rollin2k13/ArcaneON-DPI/releases)
 
-## Скачать / Download
+---
 
-[Официальные релизы / Releases](../../releases)
+ArcaneON DPI предназначен для Windows 10 и 11. Он автоматически подбирает рабочий способ подключения для YouTube и Discord. Telegram включается отдельной кнопкой. Программа не требует регистрации, подписки или установки.
 
-- **Windows x64** — основная версия для 64-битных Windows 10 / 11.
-- **Windows x86 Legacy** — экспериментальная версия только для 32-битной Windows 10; использует архивный Cygwin 3.3.6-1 и не проверена на реальной x86-системе.
+## Что нового в `v0.4.5` — Liquid Glass
 
-Запусти один EXE и подтверди стандартный запрос Windows UAC. Установка не требуется. Для полного выхода выбери «Закрыть ArcaneON DPI» в меню трея. Поддержка всех провайдеров и античитов не гарантируется. Релиз 0.3.4 является предрелизом; EXE не подписан сертификатом издателя.
+### Интерфейс
 
-## Лицензия / License
+- Стеклянные карточки, объёмная кнопка питания, мягкие блики и фирменные бирюзовые акценты ArcaneON.
+- Нативное рисование на Rust и GDI+; без Electron, захвата рабочего стола и дополнительных графических компонентов.
+- Точечный фон в стиле [arcaneon.app](https://arcaneon.app/).
+- Плавные индикаторы проверки YouTube и Discord, которые превращаются в галочки после подтверждения доступности.
+- Компактный Telegram-блок с понятным состоянием подключения и диагностикой ошибок.
 
-Собственный интерфейс, контроллер и загрузчик ArcaneON — закрытый код, все права защищены. Официальные сборки доступны бесплатно. Отдельное сетевое ядро zapret2 / winws2 (bol-van), WinDivert, Cygwin, LuaJIT и шрифты распространяются по их исходным лицензиям. Архивы соответствующих сторонних исходников, лицензий и оригинальных компонентов приложены к релизу.
+### Подключение
 
-ArcaneON DPI is an independent proprietary Rust interface/controller and launcher using the upstream zapret2 network engine. This is a distribution and issue-tracking repository, not a source-code repository for the proprietary application. Third-party rights and attribution remain intact.
+- Автоматический выбор стратегии и параллельные проверки YouTube и Discord. Повторное включение использует ранее подтверждённый рабочий вариант в рамках сеанса.
+- Отдельный локальный Telegram-прокси с автоматическим открытием Telegram Desktop при первом подключении.
+- Для Telegram используется шлюз ArcaneON на Cloudflare Workers с ограничением только направлениями Telegram; содержимое сообщений остаётся зашифрованным протоколом MTProto. Доступность зависит от сети и лимитов шлюза.
 
-Сайт / Website: [arcaneon.app](https://arcaneon.app/)
+### Работа в фоне
+
+- При закрытии окна приложение сворачивается в системный трей; соединение сохраняется.
+- Зелёная или красная точка на значке показывает состояние основной системной обработки.
+- Графические анимации при скрытом окне не отрисовываются.
+- Полный выход через меню трея завершает принадлежащие приложению процессы.
+
+---
+
+## Скачать
+
+| Версия | Система | Файл |
+| --- | --- | --- |
+| **x64** (рекомендуемая) | Windows 10 / 11, 64-bit | [ArcaneON DPI x64](https://github.com/rollin2k13/ArcaneON-DPI/releases/download/v0.4.5/ArcaneON-DPI-0.4.5-Windows-x64.exe) |
+| **x86 Legacy** | Windows 10, 32-bit | [ArcaneON DPI x86](https://github.com/rollin2k13/ArcaneON-DPI/releases/download/v0.4.5/ArcaneON-DPI-0.4.5-Windows-x86-LEGACY.exe) |
+
+[Все релизы](https://github.com/rollin2k13/ArcaneON-DPI/releases) · [SHA-256](https://github.com/rollin2k13/ArcaneON-DPI/releases/download/v0.4.5/SHA256SUMS.txt)
+
+> [!IMPORTANT]
+> Перед обновлением отключите прежнюю версию и закройте её через трей. Запустите скачанный EXE и подтвердите стандартный запрос Windows UAC, необходимый для системной обработки. Приложение не требует установки. EXE пока не подписан сертификатом издателя.
+
+## Как пользоваться
+
+1. Запустите официальный EXE для своей архитектуры.
+2. Нажмите круглую кнопку питания и дождитесь завершения проверок.
+3. Для Telegram нажмите «Включить» в его карточке и подтвердите добавление прокси в Telegram Desktop, если появится запрос.
+4. Закройте окно, чтобы оставить программу в трее. Для остановки отключите нужный режим или выберите «Закрыть ArcaneON DPI». При выключении Telegram-модуля при необходимости отключите локальный прокси в настройках Telegram.
+
+---
+
+## Совместимость и проверка
+
+- Основная версия предназначена для x64. x86 Legacy экспериментальна, включает архивный Cygwin 3.3.6-1 без текущих обновлений безопасности и не проверена на реальной 32-битной системе.
+- Подтверждена сборка Windows PE обеих архитектур и 42 теста интерфейса и упаковки. Сетевая часть сохранена от 0.4.4. Внешний вид 0.4.5 и FPS на реальном Windows ещё не измерены.
+- Доступность на всех провайдерах, работа всех функций Telegram и совместимость с FACEIT AC/другими античитами не гарантируются.
+- Системная обработка основана на неизменённом zapret2 / winws2 и штатном подписанном драйвере WinDivert. Приложение не отключает защиту Windows или античиты.
+
+---
+
+## Лицензия
+
+© 2026 ArcaneON. Все права защищены. [Лицензия ArcaneON](LICENSE.txt).
+
+Собственный интерфейс, контроллер, загрузчик и Telegram-модуль ArcaneON распространяются как бесплатные готовые сборки с закрытым исходным кодом. Репозиторий предназначен для загрузок и обратной связи.
+
+Сторонние компоненты сохраняют оригинальные лицензии и авторство: [zapret2](https://github.com/bol-van/zapret2) (MIT), [WinDivert](https://reqrypt.org/windivert.html), Cygwin, LuaJIT, RustCrypto и шрифты. При разработке Telegram-модуля изучен проект [tg-ws-proxy](https://github.com/Flowseal/tg-ws-proxy) (MIT). Соответствующие сторонние исходники и уведомления о лицензиях приложены к релизу в отдельных архивах.
+
+[Официальный сайт](https://arcaneon.app/) · [Сообщить об ошибке](https://github.com/rollin2k13/ArcaneON-DPI/issues)
+
+---
+
+## English
+
+ArcaneON DPI is a free portable Windows connectivity utility featuring an original Rust interface inspired by Liquid Glass, adaptive YouTube and Discord connectivity, and a separate Telegram Desktop proxy. Download the x64 build for 64-bit Windows 10/11, or the experimental x86 Legacy build only for 32-bit Windows 10. Standard administrator approval is required; no installer or subscription is needed. Proprietary ArcaneON code is closed-source; original third-party licensing and attribution are preserved in the release archives.
