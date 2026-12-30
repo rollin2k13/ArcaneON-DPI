@@ -3,7 +3,8 @@
 **Интернет на твоих условиях.**  
 Бесплатное портативное приложение с адаптивным системным подключением, отдельным Telegram-модулем и интерфейсом Liquid Glass на Rust.
 
-[![Скачать Windows x64](https://img.shields.io/badge/Скачать-Windows_x64-29D8C5?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/rollin2k13/ArcaneON-DPI/releases/download/v0.4.10/ArcaneON-DPI-0.4.10-Windows-x64.exe)  [![Скачать Windows x86](https://img.shields.io/badge/Скачать-Windows_x86-375B59?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/rollin2k13/ArcaneON-DPI/releases/download/v0.4.10/ArcaneON-DPI-0.4.10-Windows-x86-LEGACY.exe)
+> [!WARNING]
+> Выпуск 0.4.10 временно снят с автообновления на время проверки сообщения о срабатывании Windows Defender. Не устанавливайте эту сборку до окончания проверки и не отключайте защиту Windows.
 
 **x64 — рекомендуется для Windows 10/11.** x86 Legacy — только для 32-битной Windows 10.
 
@@ -64,8 +65,8 @@ ArcaneON DPI — бесплатная портативная программа 
 
 | Версия | Система | Файл |
 | --- | --- | --- |
-| **x64** (рекомендуемая) | Windows 10 / 11, 64-bit | [ArcaneON DPI x64](https://github.com/rollin2k13/ArcaneON-DPI/releases/download/v0.4.10/ArcaneON-DPI-0.4.10-Windows-x64.exe) |
-| **x86 Legacy** | Windows 10, 32-bit | [ArcaneON DPI x86](https://github.com/rollin2k13/ArcaneON-DPI/releases/download/v0.4.10/ArcaneON-DPI-0.4.10-Windows-x86-LEGACY.exe) |
+| **x64** (рекомендуемая) | Windows 10 / 11, 64-bit | Временно приостановлено |
+| **x86 Legacy** | Windows 10, 32-bit | Временно приостановлено |
 
 [Все релизы](https://github.com/rollin2k13/ArcaneON-DPI/releases) · [SHA-256](https://github.com/rollin2k13/ArcaneON-DPI/releases/download/v0.4.10/SHA256SUMS.txt)
 
