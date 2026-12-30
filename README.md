@@ -1,9 +1,9 @@
-# ArcaneON DPI `0.4.8` для Windows
+# ArcaneON DPI `0.4.9` для Windows
 
 **Интернет на твоих условиях.**  
 Бесплатное портативное приложение с адаптивным системным подключением, отдельным Telegram-модулем и интерфейсом Liquid Glass на Rust.
 
-[![Скачать Windows x64](https://img.shields.io/badge/Скачать-Windows_x64-29D8C5?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/rollin2k13/ArcaneON-DPI/releases/download/v0.4.8/ArcaneON-DPI-0.4.8-Windows-x64.exe)  [![Скачать Windows x86](https://img.shields.io/badge/Скачать-Windows_x86-375B59?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/rollin2k13/ArcaneON-DPI/releases/download/v0.4.8/ArcaneON-DPI-0.4.8-Windows-x86-LEGACY.exe)
+[![Скачать Windows x64](https://img.shields.io/badge/Скачать-Windows_x64-29D8C5?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/rollin2k13/ArcaneON-DPI/releases/download/v0.4.9/ArcaneON-DPI-0.4.9-Windows-x64.exe)  [![Скачать Windows x86](https://img.shields.io/badge/Скачать-Windows_x86-375B59?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/rollin2k13/ArcaneON-DPI/releases/download/v0.4.9/ArcaneON-DPI-0.4.9-Windows-x86-LEGACY.exe)
 
 **x64 — рекомендуется для Windows 10/11.** x86 Legacy — только для 32-битной Windows 10.
 
@@ -16,7 +16,10 @@
 
 ArcaneON DPI — бесплатная портативная программа для обхода DPI в Windows 10 и 11 с графическим интерфейсом для zapret2. Она автоматически подбирает рабочий способ подключения для YouTube и Discord. Для Telegram Desktop предусмотрен отдельный локальный прокси. Программа не требует регистрации, подписки или установки.
 
-## Что нового в `v0.4.8`
+## Что нового в `v0.4.9`
+
+- Встроенное обновление с заменой текущего EXE и сохранением пути. При ошибке предусмотрен откат.
+- Последняя подтверждённая стратегия хранится между запусками; подключение всегда проверяется заново.
 
 - Восстановлена зелёная галочка Discord при подтверждении доступности. Рабочие маршруты 0.4.7 оставлены без изменений.
 
@@ -25,7 +28,7 @@ ArcaneON DPI — бесплатная портативная программа 
 - Дополнительные TLS/QUIC-профили YouTube.
 - Обработка голосовых соединений Discord отдельно от HTTPS, честная индикация проверки сайта.
 - Telegram: отдельное подключение медиа и исправление одностороннего тайм-аута.
-- Кнопка «Проверить обновления» позволяет обновиться через GitHub с проверкой SHA-256 и сохранением прежнего EXE.
+- Кнопка «Проверить обновления» позволяет обновиться через GitHub с проверкой SHA-256 и заменой текущего EXE с сохранением имени и пути.
 
 
 ### Интерфейс
@@ -38,7 +41,7 @@ ArcaneON DPI — бесплатная портативная программа 
 
 ### Подключение
 
-- Автоматический выбор стратегии и параллельные проверки YouTube и Discord. Повторное включение использует ранее подтверждённый рабочий вариант в рамках сеанса.
+- Автоматический выбор стратегии и параллельные проверки YouTube и Discord. Повторное включение сначала проверяет ранее подтверждённый рабочий вариант, в том числе после перезапуска.
 - Отдельный локальный Telegram-прокси с автоматическим открытием Telegram Desktop при первом подключении.
 - Для Telegram используется шлюз ArcaneON на Cloudflare Workers с ограничением только направлениями Telegram; содержимое сообщений остаётся зашифрованным протоколом MTProto. Доступность зависит от сети и лимитов шлюза.
 
@@ -55,13 +58,13 @@ ArcaneON DPI — бесплатная портативная программа 
 
 | Версия | Система | Файл |
 | --- | --- | --- |
-| **x64** (рекомендуемая) | Windows 10 / 11, 64-bit | [ArcaneON DPI x64](https://github.com/rollin2k13/ArcaneON-DPI/releases/download/v0.4.8/ArcaneON-DPI-0.4.8-Windows-x64.exe) |
-| **x86 Legacy** | Windows 10, 32-bit | [ArcaneON DPI x86](https://github.com/rollin2k13/ArcaneON-DPI/releases/download/v0.4.8/ArcaneON-DPI-0.4.8-Windows-x86-LEGACY.exe) |
+| **x64** (рекомендуемая) | Windows 10 / 11, 64-bit | [ArcaneON DPI x64](https://github.com/rollin2k13/ArcaneON-DPI/releases/download/v0.4.9/ArcaneON-DPI-0.4.9-Windows-x64.exe) |
+| **x86 Legacy** | Windows 10, 32-bit | [ArcaneON DPI x86](https://github.com/rollin2k13/ArcaneON-DPI/releases/download/v0.4.9/ArcaneON-DPI-0.4.9-Windows-x86-LEGACY.exe) |
 
-[Все релизы](https://github.com/rollin2k13/ArcaneON-DPI/releases) · [SHA-256](https://github.com/rollin2k13/ArcaneON-DPI/releases/download/v0.4.8/SHA256SUMS.txt)
+[Все релизы](https://github.com/rollin2k13/ArcaneON-DPI/releases) · [SHA-256](https://github.com/rollin2k13/ArcaneON-DPI/releases/download/v0.4.9/SHA256SUMS.txt)
 
 > [!IMPORTANT]
-> Перед обновлением отключите прежнюю версию и закройте её через трей. Запустите скачанный EXE и подтвердите стандартный запрос Windows UAC, необходимый для системной обработки. Приложение не требует установки. EXE пока не подписан сертификатом издателя.
+> Обновление с 0.4.8 и старше один раз создаст и запустит новый EXE рядом. Начиная с 0.4.9 обновлятор содержит замену текущего файла. EXE пока не подписан сертификатом издателя. Стандартное разрешение Windows UAC необходимо для системной обработки.
 
 ## Как пользоваться
 
@@ -75,7 +78,7 @@ ArcaneON DPI — бесплатная портативная программа 
 ## Совместимость и проверка
 
 - Основная версия предназначена для x64. x86 Legacy экспериментальна, включает архивный Cygwin 3.3.6-1 без текущих обновлений безопасности и не проверена на реальной 32-битной системе.
-- 0.4.7: 88 автоматических тестов на каждой архитектуре; работа YouTube и голосового канала Discord подтверждена владельцем на Windows. 0.4.8: 46 тестов интерфейса и упаковки на каждой архитектуре, сетевые компоненты 0.4.7 сохранены побайтово. Работа у других провайдеров и передача файлов Telegram требуют проверки.
+- 0.4.7: 88 автоматических тестов на каждой архитектуре; работа YouTube и голосового канала Discord подтверждена владельцем на Windows. 0.4.8: 46 тестов интерфейса и упаковки на каждой архитектуре, сетевые компоненты 0.4.7 сохранены побайтово. 0.4.9: 62 теста на каждой архитектуре; профили, драйвер и Telegram сохранены. Реальная замена EXE на Windows, работа у других провайдеров и передача файлов Telegram требуют проверки.
 - Доступность на всех провайдерах, работа всех функций Telegram и совместимость с FACEIT AC/другими античитами не гарантируются.
 - Системная обработка основана на неизменённом zapret2 / winws2 и штатном подписанном драйвере WinDivert. Приложение не отключает защиту Windows или античиты.
 
