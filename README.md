@@ -1,9 +1,9 @@
-# ArcaneON DPI `0.4.9` для Windows
+# ArcaneON DPI `0.4.10` для Windows
 
 **Интернет на твоих условиях.**  
 Бесплатное портативное приложение с адаптивным системным подключением, отдельным Telegram-модулем и интерфейсом Liquid Glass на Rust.
 
-[![Скачать Windows x64](https://img.shields.io/badge/Скачать-Windows_x64-29D8C5?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/rollin2k13/ArcaneON-DPI/releases/download/v0.4.9/ArcaneON-DPI-0.4.9-Windows-x64.exe)  [![Скачать Windows x86](https://img.shields.io/badge/Скачать-Windows_x86-375B59?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/rollin2k13/ArcaneON-DPI/releases/download/v0.4.9/ArcaneON-DPI-0.4.9-Windows-x86-LEGACY.exe)
+[![Скачать Windows x64](https://img.shields.io/badge/Скачать-Windows_x64-29D8C5?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/rollin2k13/ArcaneON-DPI/releases/download/v0.4.10/ArcaneON-DPI-0.4.10-Windows-x64.exe)  [![Скачать Windows x86](https://img.shields.io/badge/Скачать-Windows_x86-375B59?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/rollin2k13/ArcaneON-DPI/releases/download/v0.4.10/ArcaneON-DPI-0.4.10-Windows-x86-LEGACY.exe)
 
 **x64 — рекомендуется для Windows 10/11.** x86 Legacy — только для 32-битной Windows 10.
 
@@ -16,7 +16,13 @@
 
 ArcaneON DPI — бесплатная портативная программа для обхода DPI в Windows 10 и 11 с графическим интерфейсом для zapret2. Она автоматически подбирает рабочий способ подключения для YouTube и Discord. Для Telegram Desktop предусмотрен отдельный локальный прокси. Программа не требует регистрации, подписки или установки.
 
-## Что нового в `v0.4.9`
+## Что нового в `v0.4.10`
+
+- Восстановление медиа-соединений Telegram при сбое, ограничение зависших операций и плавная отправка крупных блоков.
+- Убрана прямоугольная подложка за скруглёнными углами кнопки обновления.
+- Основные профили и компоненты YouTube и Discord не изменены.
+
+### Изменения в `v0.4.9`
 
 - Встроенное обновление с заменой текущего EXE и сохранением пути. При ошибке предусмотрен откат.
 - Последняя подтверждённая стратегия хранится между запусками; подключение всегда проверяется заново.
@@ -58,10 +64,10 @@ ArcaneON DPI — бесплатная портативная программа 
 
 | Версия | Система | Файл |
 | --- | --- | --- |
-| **x64** (рекомендуемая) | Windows 10 / 11, 64-bit | [ArcaneON DPI x64](https://github.com/rollin2k13/ArcaneON-DPI/releases/download/v0.4.9/ArcaneON-DPI-0.4.9-Windows-x64.exe) |
-| **x86 Legacy** | Windows 10, 32-bit | [ArcaneON DPI x86](https://github.com/rollin2k13/ArcaneON-DPI/releases/download/v0.4.9/ArcaneON-DPI-0.4.9-Windows-x86-LEGACY.exe) |
+| **x64** (рекомендуемая) | Windows 10 / 11, 64-bit | [ArcaneON DPI x64](https://github.com/rollin2k13/ArcaneON-DPI/releases/download/v0.4.10/ArcaneON-DPI-0.4.10-Windows-x64.exe) |
+| **x86 Legacy** | Windows 10, 32-bit | [ArcaneON DPI x86](https://github.com/rollin2k13/ArcaneON-DPI/releases/download/v0.4.10/ArcaneON-DPI-0.4.10-Windows-x86-LEGACY.exe) |
 
-[Все релизы](https://github.com/rollin2k13/ArcaneON-DPI/releases) · [SHA-256](https://github.com/rollin2k13/ArcaneON-DPI/releases/download/v0.4.9/SHA256SUMS.txt)
+[Все релизы](https://github.com/rollin2k13/ArcaneON-DPI/releases) · [SHA-256](https://github.com/rollin2k13/ArcaneON-DPI/releases/download/v0.4.10/SHA256SUMS.txt)
 
 > [!IMPORTANT]
 > Обновление с 0.4.8 и старше один раз создаст и запустит новый EXE рядом. Начиная с 0.4.9 обновлятор содержит замену текущего файла. EXE пока не подписан сертификатом издателя. Стандартное разрешение Windows UAC необходимо для системной обработки.
